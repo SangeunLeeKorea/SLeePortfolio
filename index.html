@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sarah (Sangeun) Lee — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Portfolio of Sarah (Sangeun) Lee — education, interests, and skills." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="identity">
+        <h1 id="name">Sarah (Sangeun) Lee</h1>
+        <p class="sub">Email: <a href="mailto:sarahvison8@gmail.com" id="email">sarahvison8@gmail.com</a></p>
+        <p class="sub" id="education">Education: The Ohio State University — Master's track, Computer Science &amp; Engineering</p>
+      </div>
+      <nav class="top-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#skills">Skills &amp; Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p id="about-text">
+        Hello — I'm Sarah (Sangeun) Lee. I'm Korean and currently on the Master's track in Computer Science &amp; Engineering at The Ohio State University.
+        I began my undergraduate studies at Myongji University in South Korea and later transferred to OSU to complete my degree.
+      </p>
+
+      <p>
+        I have a strong background in both technology and the arts. I used to play the violin and have a deep appreciation for music and visual art.
+        In my free time I enjoy watching crime thrillers and reading detective novels — I like puzzles and problem-solving both in and out of code.
+        This semester I want to pursue creative, artistic projects; one idea I'm exploring is "how to help disabled people interact with art."
+      </p>
+
+      <ul class="meta-list">
+        <li><strong>Full name:</strong> Sarah (Sangeun) Lee</li>
+        <li><strong>Current:</strong> The Ohio State University — Master's track, Computer Science &amp; Engineering</li>
+        <li><strong>Undergraduate:</strong> The Ohio State University (transferred from Myongji University, South Korea)</li>
+      </ul>
+    </section>
+
+    <section id="interests" class="card">
+      <h2>Interests</h2>
+      <p id="interests-text">
+        My primary interests are games, 3D animation, and 3D modeling. I focus on combining artistic expression with technology to create interactive art and experiences.
+      </p>
+      <ul class="tags" aria-label="Interests list">
+        <li>Games</li>
+        <li>3D Animation</li>
+        <li>3D Modeling</li>
+        <li>Interactive Art</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills &amp; Experience</h2>
+      <p>A summary of areas I've learned and projects I've participated in. For each area I list concrete examples below.</p>
+
+      <div class="projects-grid" role="list">
+        <article class="project" role="listitem">
+          <h3 class="project-title">Game Development</h3>
+          <p class="project-desc">Experience designing and building game mechanics, asset pipelines, and interactive systems.</p>
+          <ul>
+            <li>Undergrad course project: developed a Lethal-Company-like game (team project: design, gameplay, basic AI).</li>
+            <li>Survival-game hackathon: participated in a one-day themed hackathon to prototype a survival game from scratch.</li>
+          </ul>
+        </article>
+
+        <article class="project" role="listitem">
+          <h3 class="project-title">Web / App / Software Development</h3>
+          <p class="project-desc">Frontend and backend development experience across multiple languages and frameworks.</p>
+          <ul>
+            <li>Languages I use: Java, C#, C, Python, JavaScript (HTML/CSS for web).</li>
+            <li>Built small apps and demos in class projects and personal work (APIs, UIs, integration between services).</li>
+          </ul>
+        </article>
+
+        <article class="project" role="listitem">
+          <h3 class="project-title">Database</h3>
+          <p class="project-desc">Knowledge of database design and implementation from coursework and projects.</p>
+          <ul>
+            <li>Course project: designed and implemented a database for a demo company (schema design, queries, basic normalization).</li>
+          </ul>
+        </article>
+
+        <article class="project" role="listitem">
+          <h3 class="project-title">3D Modeling &amp; Animation</h3>
+          <p class="project-desc">Modeling, texturing, rigging and simple animation using Blender to create scenes and moving assets.</p>
+          <ul>
+            <li>Created various scenes, accessories, objects and animals and animated them in Blender.</li>
+            <li>Worked on asset pipelines for use in game and interactive demos.</li>
+          </ul>
+        </article>
+
+        <article class="project" role="listitem">
+          <h3 class="project-title">Problem Solving</h3>
+          <p class="project-desc">Analytical problem solving applied to coding, design, and everyday challenges — tied to my interest in mystery and detective stories.</p>
+          <ul>
+            <li>Approach problems by breaking them down, prototyping solutions, and iterating quickly.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Preferred contact method: Carmen Canvas. Please message me there for course- or project-related communication.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sarah (Sangeun) Lee — Built with HTML &amp; CSS</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) header.classList.add('scrolled');
+      else header.classList.remove('scrolled');
+    });
+  </script>
+</body>
+</html>
